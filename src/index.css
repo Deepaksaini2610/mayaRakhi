@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* src/index.css */
+
+
+.libertinus-serif-regular {
+    font-family: "Libertinus Serif", serif;
+    font-weight: bold;
+    font-style: normal;
+}
